@@ -46,3 +46,9 @@ Update the vendored source later:
 ```
 
 The current upstream revision is `fb5f75f2f6dbaaa649464dc089f573bea4a9ebf1`.
+
+## 라이선스
+
+- 코드: [MIT License](LICENSE)
+- 문항과 편집물: CC BY-NC-SA 4.0. 자세한 조건은 [이용 안내](https://taehyeonglim.github.io/korean-elementary-textbook/license/)를 따릅니다.
+- 교육과정 원자료 등 제3자 자료는 포함되지 않습니다.
